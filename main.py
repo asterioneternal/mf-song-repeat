@@ -1,5 +1,5 @@
 from pathlib import Path
-LINE = "Aphex Twin's 'Avril 14th' - ninety seconds of piano, but you rewound the last four notes so many times the neighbors think we broke the doorbell."
+LINE = "Bon Iver's 'Holocene' - I skip the first minute so 'I can see for miles' lands as the streetlights come on; three winters, same loop, and the left earcup crackles on 'miles'."
 def main():
     out = Path('/output'); out.mkdir(parents=True, exist_ok=True)
     (out / 'entry.txt').write_text(LINE, encoding='utf-8')
